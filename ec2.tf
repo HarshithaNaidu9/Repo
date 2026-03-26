@@ -1,7 +1,7 @@
 ########################
 # EC2 Security Group
 ########################
-
+########################
 resource "aws_security_group" "ec2_sg" {
   name = "showgo-ec2-sg"
 
